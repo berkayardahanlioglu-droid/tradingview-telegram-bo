@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: tradingview-telegram-bot
+    env: python
+    region: frankfurt
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python tradingview_api_bot.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.0
+      - key: TELEGRAM_BOT_TOKEN
+        value: 8572893808:AAHeJzplWdtaJz93aneT0LyRS6ytYgaqMIk
+      - key: TELEGRAM_CHAT_ID
+        value: 1351379421
